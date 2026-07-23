@@ -1,0 +1,11 @@
+LEARNING GOALS
+==============
+Short-term (Next 3 months):
+- Learn advanced Git workflows
+- Contribute to open source
+- Build 2 new projects
+
+Long-term (Next 12 months):
+- Become proficient in full-stack development
+- Collaborate on large open-source projects
+- Build a strong GitHub portfolio
